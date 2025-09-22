@@ -34,7 +34,6 @@ indic_bert_results/
 logs/
 
 # Dataset files
-*.csv
 *.xlsx
 *.tsv
 

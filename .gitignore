@@ -1,0 +1,68 @@
+# Python-specific ignores
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.log
+
+# Virtual environment
+.venv/
+env/
+venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Model files and large artifacts
+*.joblib
+*.pkl
+*.h5
+*.pt
+*.bin
+*.safetensors
+*.onnx
+*.tflite
+*.pb
+saved_model/
+best_indic_bert_model/
+indic_bert_results/
+logs/
+
+# Dataset files
+*.csv
+*.xlsx
+*.tsv
+
+# Streamlit and FastAPI temporary files
+*.db
+*.sqlite3
+*.cache/
+*.state
+
+# Kafka-related files
+*.log
+*.out
+*.pid
+
+# IDE-specific ignores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS-specific ignores
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Miscellaneous
+*.tmp
+*.bak
+*.old
+*.orig
+*.rej

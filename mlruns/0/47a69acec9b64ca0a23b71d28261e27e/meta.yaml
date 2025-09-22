@@ -1,0 +1,14 @@
+artifact_uri: file:///a:/VIT%20Machine%20Learning/ML%20Project%20Fall%20Sem/DravidianLangTech-EACL-2024-FakeNews-main/Dataset/mlruns/0/47a69acec9b64ca0a23b71d28261e27e/artifacts
+end_time: 1757594991852
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 47a69acec9b64ca0a23b71d28261e27e
+run_name: Indic_BERT_Enhanced_GPUAware
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757588873714
+status: 4
+tags: []
+user_id: Abhay Tiwari

@@ -7,18 +7,15 @@ from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 from transformers import AutoTokenizer, AutoModelForSequenceClassification
 
-# ---------- Request schema ----------
 class TextRequest(BaseModel):
     text: str
 
-# ---------- FastAPI app ----------
 app = FastAPI(
     title="Fake News Detection API",
     description="Predict Fake / Original using a fine-tuned Indic-BERT model",
     version="1.0.0",
 )
 
-# ---------- Globals ----------
 model = None
 tokenizer = None
 
@@ -30,7 +27,6 @@ def preprocess_text(text: str) -> str:
     text = re.sub(r'\s+', ' ', text)
     return text.strip()
 
-# ---------- Load model & tokenizer at startup ----------
 @app.on_event("startup")
 def load_models():
     global model, tokenizer
